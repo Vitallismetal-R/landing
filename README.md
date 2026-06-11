@@ -15,7 +15,7 @@
 - **Інтеграційна платформа**: Make.com
 - **AI Модель**: Google Gemini 2.5 Flash
 - **Frontend**: HTML5 / CSS3 / JavaScript (Vanilla)
-- **База даних**: Google Sheets
+- **База даних**: Google Sheets - https://docs.google.com/spreadsheets/d/1GvKSMOwJQXMWB-VLD2pr4nRd3S2jpZgTjGtporl_9_s/edit?usp=sharing
 - **Месенджер**: Telegram Bot API
 
 ## 📦 Інструкція з налаштування
